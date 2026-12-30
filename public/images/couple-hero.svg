@@ -1,0 +1,287 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 933" role="img" aria-label="Ilustrasi sepasang kekasih menikmati senja di Westminster, London">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d426e"/>
+      <stop offset="26%" stop-color="#7a5a82"/>
+      <stop offset="52%" stop-color="#c47d75"/>
+      <stop offset="74%" stop-color="#efa571"/>
+      <stop offset="100%" stop-color="#fbd89c"/>
+    </linearGradient>
+    <radialGradient id="sunGlow">
+      <stop offset="0%" stop-color="#fff0c6" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#ffd28c" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ffd28c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5b97a"/>
+      <stop offset="30%" stop-color="#c68179"/>
+      <stop offset="70%" stop-color="#6f4767"/>
+      <stop offset="100%" stop-color="#2c2244"/>
+    </linearGradient>
+    <linearGradient id="fg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b2141"/>
+      <stop offset="100%" stop-color="#140f23"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffce8a" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffce8a" stop-opacity="0.85"/>
+    </linearGradient>
+    <radialGradient id="lampGlow">
+      <stop offset="0%" stop-color="#ffe2a8" stop-opacity="0.95"/>
+      <stop offset="40%" stop-color="#ffd087" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffd087" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="haze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffcf8a" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffcf8a" stop-opacity="0.4"/>
+    </linearGradient>
+    <radialGradient id="sunCore">
+      <stop offset="0%" stop-color="#fff7de"/>
+      <stop offset="65%" stop-color="#ffe3a8"/>
+      <stop offset="100%" stop-color="#ffd28c"/>
+    </radialGradient>
+  </defs>
+
+  <!-- langit -->
+  <rect width="700" height="933" fill="url(#sky)"/>
+  <ellipse cx="350" cy="700" rx="330" ry="300" fill="url(#sunGlow)"/>
+  <circle cx="350" cy="690" r="56" fill="url(#sunCore)"/>
+  <circle cx="350" cy="690" r="160" fill="url(#sunGlow)" opacity="0.5"/>
+
+  <!-- awan -->
+  <g fill="#f6be8b" opacity="0.5">
+    <path d="M -20 236 C 30 222 70 228 108 240 C 140 230 172 236 190 250 C 140 262 50 262 -20 252 Z"/>
+    <path d="M 470 300 C 520 286 570 292 610 304 C 644 296 678 302 700 314 C 640 328 540 326 470 316 Z"/>
+    <path d="M 96 420 C 140 408 190 412 236 424 C 196 436 140 436 96 430 Z" opacity="0.7"/>
+    <path d="M 420 160 C 460 150 500 154 536 164 C 506 174 460 174 420 168 Z" opacity="0.55"/>
+  </g>
+  <g fill="#8a5f86" opacity="0.5">
+    <path d="M 300 120 C 360 104 410 108 470 122 C 410 136 350 134 300 128 Z"/>
+    <path d="M -10 500 C 50 486 110 490 170 504 C 110 516 50 516 -10 510 Z" opacity="0.6"/>
+  </g>
+
+  <!-- burung -->
+  <g fill="none" stroke="#3a2c4c" stroke-width="2.6" stroke-linecap="round" opacity="0.75">
+    <path d="M 496 282 q 8 -8 16 0 q 8 -8 16 0"/>
+    <path d="M 544 254 q 6 -6 12 0 q 6 -6 12 0"/>
+    <path d="M 150 318 q 6 -6 12 0 q 6 -6 12 0"/>
+  </g>
+
+  <!-- skyline jauh -->
+  <g fill="#6e4a72" opacity="0.55">
+    <rect x="40" y="648" width="26" height="72"/>
+    <rect x="72" y="664" width="20" height="56"/>
+    <path d="M 474 720 L 484 566 L 494 720 Z"/>
+    <path d="M 506 720 L 503 620 Q 514 610 526 620 L 524 720 Z"/>
+    <path d="M 538 720 L 541 600 L 556 720 Z"/>
+    <rect x="570" y="656" width="22" height="64"/>
+    <rect x="606" y="672" width="30" height="48"/>
+  </g>
+
+  <!-- London Eye -->
+  <g opacity="0.75">
+    <g fill="none" stroke="#523866" stroke-width="3">
+      <circle cx="108" cy="520" r="88"/>
+      <circle cx="108" cy="520" r="80" stroke-width="1" opacity="0.7"/>
+      <path d="M 108 520 V 608 M 108 520 L 45 585 M 108 520 L 171 585 M 108 520 L 66 458 M 108 520 L 150 458" stroke-width="1.2"/>
+      <path d="M 96 520 L 66 690 M 120 520 L 150 690" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g fill="#523866">
+      <circle cx="108" cy="432" r="5"/><circle cx="170" cy="458" r="5"/><circle cx="192" cy="520" r="5"/>
+      <circle cx="170" cy="582" r="5"/><circle cx="108" cy="608" r="5"/><circle cx="46" cy="582" r="5"/>
+      <circle cx="24" cy="520" r="5"/><circle cx="46" cy="458" r="5"/>
+      <circle cx="108" cy="520" r="7"/>
+    </g>
+  </g>
+
+  <!-- Westminster + Big Ben -->
+  <g fill="#33234a">
+    <!-- Parliament -->
+    <rect x="206" y="646" width="240" height="86"/>
+    <g>
+      <path d="M 212 646 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 l 5 -10 l 5 10 Z"/>
+    </g>
+    <!-- Big Ben -->
+    <rect x="430" y="470" width="48" height="262"/>
+    <rect x="424" y="468" width="60" height="6"/>
+    <rect x="420" y="418" width="68" height="52"/>
+    <rect x="425" y="404" width="58" height="6"/>
+    <rect x="428" y="378" width="52" height="28"/>
+    <path d="M 454 326 C 458 344 468 362 486 380 L 422 380 C 440 362 450 344 454 326 Z"/>
+    <rect x="452.5" y="314" width="3" height="14"/>
+    <rect x="416" y="388" width="7" height="24"/>
+    <path d="M 414 388 l 5.5 -12 l 5.5 12 Z"/>
+    <rect x="485" y="388" width="7" height="24"/>
+    <path d="M 483 388 l 5.5 -12 l 5.5 12 Z"/>
+    <!-- clock -->
+    <circle cx="454" cy="440" r="19" fill="#f7dfa8"/>
+    <circle cx="454" cy="440" r="19" fill="none" stroke="#d9a55f" stroke-width="2.5"/>
+    <path d="M 454 440 V 428 M 454 440 L 463 445" stroke="#33234a" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    <circle cx="454" cy="440" r="2.4" fill="#33234a"/>
+    <!-- lit windows -->
+    <g fill="#ffd48c" opacity="0.78">
+      <rect x="438" y="494" width="4" height="18" rx="2"/>
+      <rect x="466" y="494" width="4" height="18" rx="2"/>
+      <rect x="438" y="540" width="4" height="18" rx="2"/>
+      <rect x="466" y="540" width="4" height="18" rx="2"/>
+      <rect x="438" y="590" width="4" height="18" rx="2"/>
+      <rect x="466" y="590" width="4" height="18" rx="2"/>
+      <rect x="226" y="670" width="5" height="16" rx="2.5"/>
+      <rect x="254" y="670" width="5" height="16" rx="2.5"/>
+      <rect x="282" y="670" width="5" height="16" rx="2.5"/>
+      <rect x="310" y="670" width="5" height="16" rx="2.5"/>
+      <rect x="338" y="670" width="5" height="16" rx="2.5"/>
+      <rect x="366" y="670" width="5" height="16" rx="2.5"/>
+      <rect x="394" y="670" width="5" height="16" rx="2.5"/>
+      <rect x="422" y="670" width="5" height="16" rx="2.5"/>
+    </g>
+  </g>
+  <!-- rim cahaya matahari pada menara -->
+  <path d="M 478 470 H 480 V 732 M 478 378 H 482" stroke="#ffcf8a" stroke-width="2.4" opacity="0.55" fill="none"/>
+
+  <!-- kabut keemasan -->
+  <rect x="0" y="620" width="700" height="130" fill="url(#haze)"/>
+
+  <!-- sungai -->
+  <rect x="0" y="732" width="700" height="201" fill="url(#water)"/>
+  <rect x="0" y="731" width="700" height="3" fill="#ffe1a6" opacity="0.7"/>
+  <g fill="#ffe3a8">
+    <rect x="322" y="744" width="56" height="4" rx="2" opacity="0.8"/>
+    <rect x="330" y="758" width="40" height="3.4" rx="1.7" opacity="0.7"/>
+    <rect x="312" y="774" width="76" height="4" rx="2" opacity="0.65"/>
+    <rect x="332" y="790" width="36" height="3.2" rx="1.6" opacity="0.55"/>
+    <rect x="300" y="808" width="100" height="4" rx="2" opacity="0.5"/>
+    <rect x="326" y="826" width="48" height="3.2" rx="1.6" opacity="0.4"/>
+  </g>
+  <rect x="430" y="732" width="48" height="120" fill="#1c1431" opacity="0.28"/>
+  <g fill="none" stroke="#ffe0a6" stroke-width="1.8" stroke-linecap="round" opacity="0.4">
+    <path d="M 40 770 h 64"/><path d="M 130 804 h 48"/><path d="M 540 780 h 70"/><path d="M 600 816 h 54"/><path d="M 86 846 h 80"/>
+  </g>
+
+  <!-- jembatan -->
+  <g>
+    <rect x="0" y="724" width="700" height="18" fill="#231a38"/>
+    <rect x="0" y="724" width="700" height="2.6" fill="#6b4b6c"/>
+    <path d="M 0 742 V 768 Q 54 726 100 768 V 742 Z" fill="#231a38"/>
+    <path d="M 130 742 V 768 Q 196 720 262 768 V 742 Z" fill="#231a38"/>
+    <path d="M 300 742 V 768 Q 366 720 432 768 V 742 Z" fill="#231a38"/>
+    <path d="M 470 742 V 768 Q 536 720 602 768 V 742 Z" fill="#231a38"/>
+    <path d="M 636 742 V 768 Q 670 730 700 760 V 742 Z" fill="#231a38"/>
+    <!-- lampu jembatan -->
+    <g>
+      <circle cx="112" cy="706" r="26" fill="url(#lampGlow)"/>
+      <circle cx="112" cy="706" r="4.4" fill="#ffe2a8"/>
+      <rect x="110.6" y="708" width="2.8" height="19" fill="#231a38"/>
+      <circle cx="300" cy="706" r="26" fill="url(#lampGlow)"/>
+      <circle cx="300" cy="706" r="4.4" fill="#ffe2a8"/>
+      <rect x="298.6" y="708" width="2.8" height="19" fill="#231a38"/>
+      <circle cx="520" cy="706" r="26" fill="url(#lampGlow)"/>
+      <circle cx="520" cy="706" r="4.4" fill="#ffe2a8"/>
+      <rect x="518.6" y="708" width="2.8" height="19" fill="#231a38"/>
+      <circle cx="662" cy="706" r="26" fill="url(#lampGlow)"/>
+      <circle cx="662" cy="706" r="4.4" fill="#ffe2a8"/>
+      <rect x="660.6" y="708" width="2.8" height="19" fill="#231a38"/>
+    </g>
+  </g>
+
+  <!-- bus kecil di jembatan -->
+  <g transform="translate(232 696) scale(0.5)">
+    <rect x="0" y="0" width="84" height="34" rx="6" fill="#a52a35"/>
+    <rect x="8" y="6" width="14" height="9" rx="1.5" fill="#ffe3ad"/>
+    <rect x="26" y="6" width="14" height="9" rx="1.5" fill="#ffe3ad"/>
+    <rect x="44" y="6" width="14" height="9" rx="1.5" fill="#ffe3ad"/>
+    <rect x="62" y="6" width="14" height="9" rx="1.5" fill="#ffe3ad"/>
+    <rect x="8" y="20" width="20" height="8" rx="1.5" fill="#ffe3ad"/>
+    <rect x="62" y="20" width="14" height="8" rx="1.5" fill="#ffe3ad"/>
+    <circle cx="20" cy="36" r="7" fill="#161320"/>
+    <circle cx="64" cy="36" r="7" fill="#161320"/>
+  </g>
+
+  <!-- daratan depan -->
+  <path d="M 0 850 C 120 836 240 842 360 852 C 480 860 600 846 700 856 V 933 H 0 Z" fill="url(#fg)"/>
+
+  <!-- tiang lampu kanan -->
+  <g>
+    <circle cx="592" cy="620" r="92" fill="url(#lampGlow)" opacity="0.9"/>
+    <rect x="588" y="618" width="8" height="250" fill="#191228"/>
+    <rect x="578" y="852" width="28" height="20" fill="#191228"/>
+    <path d="M 570 618 h 44 l -8 -52 h -28 Z" fill="#ffe1a4"/>
+    <path d="M 566 618 L 592 568 L 618 618 Z" fill="#191228" opacity="0.9"/>
+    <path d="M 570 618 h 44 l -8 -52 h -28 Z" fill="none" stroke="#191228" stroke-width="4"/>
+    <path d="M 592 566 l 0 -20" stroke="#191228" stroke-width="5"/>
+    <circle cx="592" cy="542" r="5" fill="#191228"/>
+  </g>
+
+  <!-- pagar tepi sungai kiri -->
+  <g fill="#140f23">
+    <rect x="0" y="838" width="118" height="4"/>
+    <path d="M 6 838 v 40 q 4 6 8 0 v -40 z"/>
+    <path d="M 21 838 v 40 q 4 6 8 0 v -40 z"/>
+    <path d="M 36 838 v 40 q 4 6 8 0 v -40 z"/>
+    <path d="M 51 838 v 40 q 4 6 8 0 v -40 z"/>
+    <path d="M 66 838 v 40 q 4 6 8 0 v -40 z"/>
+    <path d="M 81 838 v 40 q 4 6 8 0 v -40 z"/>
+    <path d="M 96 838 v 40 q 4 6 8 0 v -40 z"/>
+    <path d="M 111 838 v 40 q 4 6 8 0 v -40 z"/>
+  </g>
+
+  <!-- PASANGAN -->
+  <g>
+    <!-- bayangan -->
+    <ellipse cx="348" cy="922" rx="116" ry="12" fill="#090612" opacity="0.55"/>
+
+    <!-- pria (kiri) -->
+    <g fill="#150f25">
+      <!-- jas -->
+      <path d="M 250 922 L 252 792 C 254 760 274 742 300 736 L 338 734 C 356 744 366 766 366 792 L 366 922 Z"/>
+      <!-- kepala -->
+      <ellipse cx="319" cy="688" rx="26" ry="30"/>
+      <!-- rambut -->
+      <path d="M 293 684 C 292 662 306 650 322 650 C 340 650 350 664 346 684 C 342 672 334 666 322 668 C 310 666 300 672 293 684 Z"/>
+      <!-- leher -->
+      <rect x="310" y="712" width="20" height="24"/>
+      <!-- kaki -->
+      <rect x="268" y="900" width="34" height="26"/>
+      <rect x="322" y="900" width="34" height="26"/>
+      <!-- tangan kiri -->
+      <path d="M 252 790 C 242 820 244 852 252 872 L 266 868 C 260 846 260 818 268 794 Z"/>
+    </g>
+    <!-- rim light pria -->
+    <path d="M 337 660 C 350 668 352 684 346 702 M 366 792 C 366 770 360 752 344 740" fill="none" stroke="url(#rim)" stroke-width="3" stroke-linecap="round"/>
+    <!-- kerah kemeja pria -->
+    <path d="M 306 734 L 320 758 L 334 734" fill="none" stroke="#e9d9bd" stroke-width="2.4" opacity="0.65"/>
+
+    <!-- wanita (kanan) -->
+    <g fill="#150f25">
+      <!-- gaun -->
+      <path d="M 366 922 L 372 800 C 374 768 388 746 408 736 L 438 736 C 454 748 460 770 460 798 L 472 922 Z"/>
+      <!-- rok mengembang -->
+      <path d="M 380 842 C 400 830 444 830 462 842 L 476 922 H 362 Z"/>
+      <!-- kepala -->
+      <ellipse cx="422" cy="686" rx="24" ry="28"/>
+      <!-- rambut + sanggul -->
+      <path d="M 398 684 C 398 662 412 652 426 652 C 442 652 450 666 447 686 C 444 672 436 666 424 668 C 412 668 404 674 398 684 Z"/>
+      <circle cx="446" cy="664" r="12"/>
+      <!-- leher -->
+      <rect x="414" y="708" width="16" height="24"/>
+      <!-- tangan kanan menggandeng -->
+      <path d="M 368 800 C 352 812 342 826 340 846 L 354 850 C 356 834 364 820 378 810 Z"/>
+    </g>
+    <!-- rim light wanita -->
+    <path d="M 441 660 C 452 668 452 684 446 700 M 460 798 C 460 776 452 756 438 742" fill="none" stroke="url(#rim)" stroke-width="3" stroke-linecap="round"/>
+    <!-- tangan bergandengan -->
+    <g fill="#150f25">
+      <rect x="330" y="842" width="26" height="18" rx="9"/>
+    </g>
+    <path d="M 333 842 C 338 834 352 834 356 844" fill="none" stroke="#e9d9bd" stroke-width="2" opacity="0.5"/>
+    <!-- buket kecil di tangan wanita? -->
+    <g transform="translate(456 832) rotate(14)">
+      <path d="M 0 0 C 10 -16 26 -18 34 -6 C 26 4 12 8 0 0 Z" fill="#8a3b44"/>
+      <path d="M 2 2 C 16 2 26 8 30 20 C 16 18 6 12 2 2 Z" fill="#722f37"/>
+      <circle cx="4" cy="4" r="6" fill="#c98a8f"/>
+      <path d="M 0 0 L -10 22" stroke="#2f4a3f" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M -2 6 C -12 4 -16 10 -14 16 C -8 16 -2 12 -2 6 Z" fill="#3d5a48"/>
+    </g>
+  </g>
+
+</svg>

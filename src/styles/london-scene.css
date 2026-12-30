@@ -1,0 +1,752 @@
+/* ═════════════════════════════════════════════════════════════════════════════
+   LONDON SCENE — layered SVG art, lighting moods & cinematic animation
+   ═════════════════════════════════════════════════════════════════════════════ */
+
+.scene-layer {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.scene-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.scene-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  background:
+    radial-gradient(125% 92% at 50% 42%, transparent 52%, rgba(5, 10, 19, 0.46) 100%);
+}
+
+/* ── Parallax pointer (desktop, fine pointer) ─────────────────────────────── */
+.parallax {
+  transition: transform 1.25s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.parallax-on .parallax {
+  transform: translate3d(
+    calc(var(--px, 0) * var(--depth, 0px)),
+    calc(var(--py, 0) * var(--depth, 0px)),
+    0
+  );
+}
+
+/* ── Clouds ───────────────────────────────────────────────────────────────── */
+.cloud-drift {
+  animation: cloud-drift 96s ease-in-out infinite alternate;
+}
+.cloud-drift--b {
+  animation-duration: 128s;
+  animation-direction: alternate-reverse;
+}
+.cloud-drift--c {
+  animation-duration: 74s;
+}
+
+@keyframes cloud-drift {
+  from {
+    transform: translateX(-26px);
+  }
+  to {
+    transform: translateX(34px);
+  }
+}
+
+/* ── Birds ────────────────────────────────────────────────────────────────── */
+.bird-flight {
+  animation: bird-cross 56s linear infinite;
+}
+.bird-flight--1 {
+  animation-duration: 58s;
+  animation-delay: -9s;
+}
+.bird-flight--2 {
+  animation-duration: 74s;
+  animation-delay: -31s;
+}
+.bird-flight--3 {
+  animation-duration: 64s;
+  animation-delay: -47s;
+}
+.bird-bob {
+  animation: bird-bob 3.4s ease-in-out infinite alternate;
+}
+
+@keyframes bird-cross {
+  0% {
+    transform: translate(-140px, 26px);
+  }
+  45% {
+    transform: translate(480px, -14px);
+  }
+  100% {
+    transform: translate(1150px, -64px);
+  }
+}
+
+@keyframes bird-bob {
+  from {
+    transform: translateY(-3px);
+  }
+  to {
+    transform: translateY(3px);
+  }
+}
+
+/* ── Stars & bokeh ────────────────────────────────────────────────────────── */
+.star {
+  fill: #f6ecd4;
+  opacity: 0.85;
+  animation: star-twinkle 4s ease-in-out infinite alternate;
+}
+
+@keyframes star-twinkle {
+  from {
+    opacity: 0.22;
+  }
+  to {
+    opacity: 0.95;
+  }
+}
+
+.bokeh-dot {
+  animation: bokeh-float 8s ease-in-out infinite alternate;
+}
+
+@keyframes bokeh-float {
+  from {
+    transform: translateY(-1.8px);
+  }
+  to {
+    transform: translateY(1.8px);
+  }
+}
+
+/* ── Sun, fog, glow ───────────────────────────────────────────────────────── */
+.sun-pulse {
+  animation: sun-pulse 9s ease-in-out infinite alternate;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes sun-pulse {
+  from {
+    transform: scale(0.97);
+    opacity: 0.88;
+  }
+  to {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+}
+
+.fog-band {
+  animation: fog-drift 84s ease-in-out infinite alternate;
+}
+.fog-band--b {
+  animation-duration: 112s;
+  animation-direction: alternate-reverse;
+}
+.fog-band--c {
+  animation-duration: 66s;
+}
+
+@keyframes fog-drift {
+  from {
+    transform: translateX(-46px);
+  }
+  to {
+    transform: translateX(46px);
+  }
+}
+
+.lamp-glow,
+.w-lamp-glow,
+.tb-lamp-glow {
+  animation: glow-pulse 6.5s ease-in-out infinite alternate;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes glow-pulse {
+  from {
+    transform: scale(0.92);
+  }
+  to {
+    transform: scale(1.06);
+  }
+}
+
+/* ── London Eye ───────────────────────────────────────────────────────────── */
+.eye-spin {
+  animation: eye-spin 170s linear infinite;
+  transform-box: view-box;
+}
+
+@keyframes eye-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.eye-rim,
+.eye-leg,
+.eye-spoke {
+  stroke: var(--eye-color, #33485e);
+  transition: stroke 1.5s ease;
+}
+.eye-leg {
+  opacity: 0.85;
+}
+.eye-rim-dot {
+  fill: var(--eye-dot, #4c6076);
+  transition: fill 1.5s ease;
+}
+.eye-capsule {
+  fill: var(--eye-capsule, #55708a);
+  transition: fill 1.5s ease;
+}
+.eye-hub {
+  fill: var(--eye-hub, #243a4e);
+  transition: fill 1.5s ease;
+}
+.eye-hub-inner {
+  fill: var(--eye-color, #33485e);
+  opacity: 0.6;
+  transition: fill 1.5s ease;
+}
+
+/* ── River Thames ─────────────────────────────────────────────────────────── */
+.river-shimmer {
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  fill: none;
+  opacity: var(--shimmer-op, 0.42);
+  animation: shimmer-move 7s ease-in-out infinite alternate;
+}
+
+@keyframes shimmer-move {
+  from {
+    transform: translateX(-9px);
+    opacity: calc(var(--shimmer-op, 0.42) * 0.45);
+  }
+  to {
+    transform: translateX(9px);
+    opacity: var(--shimmer-op, 0.42);
+  }
+}
+
+.river-dash {
+  opacity: var(--dash-opacity, 0.8);
+  animation: dash-pulse 4.6s ease-in-out infinite alternate;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes dash-pulse {
+  from {
+    transform: scaleX(0.84);
+    opacity: calc(var(--dash-opacity, 0.8) * 0.5);
+  }
+  to {
+    transform: scaleX(1.07);
+    opacity: var(--dash-opacity, 0.8);
+  }
+}
+
+/* ── Bus ──────────────────────────────────────────────────────────────────── */
+.bus-drive {
+  animation: bus-cross linear infinite;
+  will-change: transform;
+}
+
+@keyframes bus-cross {
+  from {
+    transform: translateX(-170px);
+  }
+  to {
+    transform: translateX(1190px);
+  }
+}
+
+.bus-wheel {
+  animation: wheel-spin var(--wheel-duration, 2.4s) linear infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes wheel-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ── Clock hands (Big Ben) ────────────────────────────────────────────────── */
+.clock-hand {
+  transform-box: view-box;
+  fill: var(--w-clock-hand, #1d2f42);
+  transition: fill 1.5s ease;
+}
+.clock-hand--minute {
+  animation: clock-spin 160s linear infinite;
+}
+.clock-hand--hour {
+  animation: clock-spin 2400s linear infinite;
+}
+.clock-hand--second {
+  animation: clock-spin 60s steps(60, end) infinite;
+  fill: #a52a35;
+}
+
+@keyframes clock-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ── Victorian lamp (shared) ──────────────────────────────────────────────── */
+.lamp-pole {
+  fill: var(--lamp-pole, #16232f);
+  color: var(--lamp-pole, #16232f);
+  transition: fill 1.5s ease, color 1.5s ease;
+}
+.lamp-frame {
+  stroke: var(--lamp-pole, #16232f);
+  transition: stroke 1.5s ease;
+}
+.lamp-glass {
+  fill: var(--lamp-glass, #ffe6b3);
+  opacity: var(--lamp-glass-o, 0.65);
+  transition: fill 1.5s ease, opacity 1.5s ease;
+}
+.lamp-glow {
+  opacity: var(--lamp-glow-o, 0.55);
+  transition: opacity 1.5s ease;
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   WESTMINSTER — tiga suasana: dawn · warm · night
+   ═════════════════════════════════════════════════════════════════════════════ */
+.westminster[data-mood='dawn'] {
+  --w-sky-1: #93a9bb;
+  --w-sky-2: #c8d0d2;
+  --w-sky-3: #efdcc8;
+  --w-sky-4: #f6e5d0;
+  --w-sun: #ffe9c4;
+  --w-sun-op: 1;
+  --w-moon-op: 0;
+  --w-stars-op: 0;
+  --w-cloud: #f9efe2;
+  --w-cloud-op: 0.86;
+  --w-far: #6f869c;
+  --w-far-op: 0.45;
+  --w-main: #2c4157;
+  --w-main-2: #425a71;
+  --w-window: #ffdca6;
+  --w-window-o: 0.22;
+  --w-clock-face: #f6ecd4;
+  --w-clock-ring: #c9a86e;
+  --w-clock-hand: #1d2f42;
+  --w-clock-glow-o: 0.22;
+  --w-eye: #33485e;
+  --w-eye-dot: #4c6076;
+  --w-eye-capsule: #55708a;
+  --w-eye-hub: #243a4e;
+  --w-river-1: #c8cac3;
+  --w-river-2: #8a9fae;
+  --w-river-3: #30475d;
+  --w-shimmer: #f7e9d5;
+  --w-shimmer-o: 0.6;
+  --w-sun-reflect: #fbe6c4;
+  --w-sun-reflect-o: 0.55;
+  --w-bridge: #253a4e;
+  --w-bridge-rail: #3f566d;
+  --w-lamp: #ffe7b5;
+  --w-lamp-glow-o: 0.34;
+  --w-fg: #16252f;
+  --w-lantern: #f7e0ad;
+  --w-lantern-o: 0.62;
+  --w-lampglow-fg-o: 0.42;
+  --w-fog: #f4ece1;
+  --w-fog-o: 0.36;
+  --w-rim: #f5d6a8;
+  --w-rim-o: 0.22;
+  --w-bird: #2f4356;
+}
+
+.westminster[data-mood='warm'] {
+  --w-sky-1: #9c8ea4;
+  --w-sky-2: #d8a697;
+  --w-sky-3: #f4c99b;
+  --w-sky-4: #f9dab0;
+  --w-sun: #ffe0a8;
+  --w-sun-op: 1;
+  --w-moon-op: 0;
+  --w-stars-op: 0;
+  --w-cloud: #fadfc6;
+  --w-cloud-op: 0.86;
+  --w-far: #8d6f88;
+  --w-far-op: 0.45;
+  --w-main: #3c2d47;
+  --w-main-2: #5b4463;
+  --w-window: #ffd08a;
+  --w-window-o: 0.55;
+  --w-clock-face: #fbe6bd;
+  --w-clock-ring: #d3a86a;
+  --w-clock-hand: #2a1f33;
+  --w-clock-glow-o: 0.32;
+  --w-eye: #4a3854;
+  --w-eye-dot: #6b5374;
+  --w-eye-capsule: #7a5d80;
+  --w-eye-hub: #33263f;
+  --w-river-1: #efbf93;
+  --w-river-2: #b98080;
+  --w-river-3: #3c2c49;
+  --w-shimmer: #ffe4ba;
+  --w-shimmer-o: 0.65;
+  --w-sun-reflect: #ffe0a8;
+  --w-sun-reflect-o: 0.78;
+  --w-bridge: #30253b;
+  --w-bridge-rail: #5a4563;
+  --w-lamp: #ffe3a8;
+  --w-lamp-glow-o: 0.55;
+  --w-fg: #1e1629;
+  --w-lantern: #ffe0a8;
+  --w-lantern-o: 0.9;
+  --w-lampglow-fg-o: 0.68;
+  --w-fog: #f6dcc2;
+  --w-fog-o: 0.3;
+  --w-rim: #f8c892;
+  --w-rim-o: 0.34;
+  --w-bird: #3a2b45;
+}
+
+.westminster[data-mood='night'] {
+  --w-sky-1: #060f1d;
+  --w-sky-2: #0c1b2e;
+  --w-sky-3: #182c43;
+  --w-sky-4: #2b3a52;
+  --w-sun: #ffe9c4;
+  --w-sun-op: 0;
+  --w-moon-op: 1;
+  --w-stars-op: 1;
+  --w-cloud: #22364e;
+  --w-cloud-op: 0.6;
+  --w-far: #152538;
+  --w-far-op: 0.9;
+  --w-main: #0b1826;
+  --w-main-2: #1d3146;
+  --w-window: #ffcf82;
+  --w-window-o: 0.95;
+  --w-clock-face: #ffe8b5;
+  --w-clock-ring: #e3c58a;
+  --w-clock-hand: #0d1927;
+  --w-clock-glow-o: 0.65;
+  --w-eye: #1c3047;
+  --w-eye-dot: #d9b878;
+  --w-eye-capsule: #e6c489;
+  --w-eye-hub: #12243a;
+  --w-river-1: #172b42;
+  --w-river-2: #0d1c2f;
+  --w-river-3: #06101b;
+  --w-shimmer: #3d5c7c;
+  --w-shimmer-o: 0.5;
+  --w-sun-reflect: #ffd48c;
+  --w-sun-reflect-o: 0.3;
+  --w-bridge: #0a1522;
+  --w-bridge-rail: #22394f;
+  --w-lamp: #ffe0a1;
+  --w-lamp-glow-o: 0.95;
+  --w-fg: #050c15;
+  --w-lantern: #ffe3aa;
+  --w-lantern-o: 1;
+  --w-lampglow-fg-o: 0.95;
+  --w-fog: #46617e;
+  --w-fog-o: 0.32;
+  --w-rim: #7fa2c4;
+  --w-rim-o: 0.2;
+  --w-bird: #0a1522;
+}
+
+.w-sky-1 {
+  stop-color: var(--w-sky-1);
+  transition: stop-color 1.5s ease;
+}
+.w-sky-2 {
+  stop-color: var(--w-sky-2);
+  transition: stop-color 1.5s ease;
+}
+.w-sky-3 {
+  stop-color: var(--w-sky-3);
+  transition: stop-color 1.5s ease;
+}
+.w-sky-4 {
+  stop-color: var(--w-sky-4);
+  transition: stop-color 1.5s ease;
+}
+.w-sun {
+  opacity: var(--w-sun-op);
+  transition: opacity 1.5s ease;
+}
+.w-sun-stop {
+  stop-color: var(--w-sun);
+  transition: stop-color 1.5s ease;
+}
+.w-sun-core {
+  fill: #fff3d9;
+}
+.w-moon {
+  opacity: var(--w-moon-op);
+  transition: opacity 1.5s ease;
+}
+.w-stars {
+  opacity: var(--w-stars-op);
+  transition: opacity 1.5s ease;
+}
+.w-clouds {
+  opacity: var(--w-cloud-op);
+  transition: opacity 1.5s ease;
+}
+.westminster .cloud-shape {
+  fill: var(--w-cloud);
+  transition: fill 1.5s ease;
+}
+.w-birds .bird-wings {
+  stroke: var(--w-bird);
+  transition: stroke 1.5s ease;
+}
+.w-far {
+  fill: var(--w-far);
+  opacity: var(--w-far-op);
+  transition: fill 1.5s ease, opacity 1.5s ease;
+}
+.w-eye {
+  --eye-color: var(--w-eye);
+  --eye-dot: var(--w-eye-dot);
+  --eye-capsule: var(--w-eye-capsule);
+  --eye-hub: var(--w-eye-hub);
+}
+.w-main {
+  fill: var(--w-main);
+  transition: fill 1.5s ease;
+}
+.w-detail {
+  fill: var(--w-main-2);
+  opacity: 0.55;
+  transition: fill 1.5s ease;
+}
+.w-windows {
+  fill: var(--w-window);
+  opacity: var(--w-window-o);
+  transition: fill 1.5s ease, opacity 1.5s ease;
+}
+.w-rim {
+  fill: var(--w-rim);
+  opacity: var(--w-rim-o);
+  transition: fill 1.5s ease, opacity 1.5s ease;
+}
+.w-clock-glow {
+  opacity: var(--w-clock-glow-o);
+  transition: opacity 1.5s ease;
+}
+.w-clock-glow-stop {
+  stop-color: var(--w-clock-face);
+  transition: stop-color 1.5s ease;
+}
+.w-clock-ring {
+  fill: var(--w-clock-ring);
+  transition: fill 1.5s ease;
+}
+.w-clock-face {
+  fill: var(--w-clock-face);
+  transition: fill 1.5s ease;
+}
+.w-clock-ticks line {
+  stroke: var(--w-clock-hand);
+  transition: stroke 1.5s ease;
+}
+.w-clock-pin {
+  fill: var(--w-clock-hand);
+  transition: fill 1.5s ease;
+}
+.w-river-1 {
+  stop-color: var(--w-river-1);
+  transition: stop-color 1.5s ease;
+}
+.w-river-2 {
+  stop-color: var(--w-river-2);
+  transition: stop-color 1.5s ease;
+}
+.w-river-3 {
+  stop-color: var(--w-river-3);
+  transition: stop-color 1.5s ease;
+}
+.w-shimmers .river-shimmer {
+  stroke: var(--w-shimmer);
+  --shimmer-op: var(--w-shimmer-o);
+}
+.w-sun-dashes .river-dash {
+  fill: var(--w-sun-reflect);
+  --dash-opacity: var(--w-sun-reflect-o);
+}
+.w-clock-reflect {
+  fill: var(--w-window);
+  opacity: calc(var(--w-window-o) * 0.85);
+  transition: fill 1.5s ease, opacity 1.5s ease;
+}
+.w-fog {
+  opacity: var(--w-fog-o);
+  transition: opacity 1.5s ease;
+}
+.w-fog-stop {
+  stop-color: var(--w-fog);
+  transition: stop-color 1.5s ease;
+}
+.w-bridge-shape {
+  fill: var(--w-bridge);
+  transition: fill 1.5s ease;
+}
+.w-bridge-rail {
+  fill: var(--w-bridge-rail);
+  transition: fill 1.5s ease;
+}
+.w-bridge .w-lamp-head {
+  fill: var(--w-lamp);
+  transition: fill 1.5s ease;
+}
+.w-lamp-glow {
+  opacity: var(--w-lamp-glow-o);
+  transition: opacity 1.5s ease;
+}
+.w-lamp-stop {
+  stop-color: var(--w-lamp);
+  transition: stop-color 1.5s ease;
+}
+.w-foreground {
+  --lamp-pole: var(--w-fg);
+  --lamp-glass: var(--w-lantern);
+  --lamp-glass-o: var(--w-lantern-o);
+  --lamp-glow-o: var(--w-lampglow-fg-o);
+}
+.w-fg-fill {
+  fill: var(--w-fg);
+  transition: fill 1.5s ease;
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   TOWER BRIDGE — golden hour
+   ═════════════════════════════════════════════════════════════════════════════ */
+.towerbridge .cloud-shape {
+  fill: #9a6a8b;
+}
+.towerbridge .cloud-layer--lit .cloud-shape {
+  fill: #f9bf7d;
+}
+.towerbridge .bird-wings {
+  stroke: #3a2a4a;
+  opacity: 0.8;
+}
+.tb-far {
+  fill: #6e4a74;
+  opacity: 0.5;
+}
+.tb-main {
+  fill: #2b2142;
+}
+.tb-stroke {
+  stroke: #2b2142;
+}
+.tb-line-stroke {
+  stroke: #4a3a62;
+}
+.tb-rail {
+  fill: #4c3b66;
+}
+.tb-deep {
+  fill: #1c1530;
+}
+.tb-rim {
+  fill: #f7ad66;
+}
+.tb-window {
+  fill: #ffd28f;
+}
+.tb-fg {
+  fill: #191230;
+}
+.towerbridge .river-shimmer {
+  stroke: #ffd9a3;
+  --shimmer-op: 0.42;
+}
+.towerbridge .river-dash {
+  fill: #ffe1a4;
+  --dash-opacity: 0.82;
+}
+.tb-foreground {
+  --lamp-pole: #191230;
+  --lamp-glass: #ffe0a8;
+  --lamp-glass-o: 0.95;
+  --lamp-glow-o: 0.8;
+}
+.tb-lamp-glow {
+  opacity: 0.8;
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   VINTAGE STREET — suasana hangat sepia
+   ═════════════════════════════════════════════════════════════════════════════ */
+.vintagestreet {
+  --lamp-pole: #2c2a2b;
+  --lamp-glass: #ffe2a8;
+  --lamp-glass-o: 0.92;
+  --lamp-glow-o: 0.85;
+}
+.vintagestreet .cloud-shape {
+  fill: #faf1e2;
+}
+.vintagestreet .bird-wings {
+  stroke: #6a5a4a;
+  opacity: 0.8;
+}
+.vs-far {
+  fill: #c8b598;
+  opacity: 0.75;
+}
+
+/* ── Reduced motion ───────────────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .bus-drive {
+    animation: none !important;
+    transform: translateX(420px);
+  }
+  .eye-spin,
+  .clock-hand,
+  .cloud-drift,
+  .bird-flight,
+  .bird-bob,
+  .fog-band,
+  .river-shimmer,
+  .river-dash,
+  .star,
+  .sun-pulse,
+  .lamp-glow,
+  .w-lamp-glow,
+  .tb-lamp-glow,
+  .bokeh-dot,
+  .bus-wheel {
+    animation: none !important;
+  }
+  .parallax {
+    transition: none;
+  }
+  .parallax-on .parallax {
+    transform: none;
+  }
+}

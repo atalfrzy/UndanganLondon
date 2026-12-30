@@ -1,0 +1,321 @@
+body {
+  background: var(--color-ivory);
+}
+.chapters:focus,
+.invite-section:focus {
+  outline: none;
+}
+.invite-section {
+  overflow-wrap: anywhere;
+}
+.invite-section + .invite-section {
+  border-top: 1px solid #b89b654a;
+}
+.hero-page,
+.closing {
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+}
+.hero-page {
+  padding-block: clamp(42px, 7dvh, 90px);
+}
+.hero-title {
+  font: 400 clamp(42px, 13cqw, 87px)/1.22 var(--font-script);
+  margin: 20px auto 32px;
+}
+.hero-title .amp {
+  font-size: 0.76em;
+  color: #926e38;
+}
+.hero-arch {
+  width: min(72%, 32dvh, 315px);
+}
+.hero-arch__media {
+  aspect-ratio: 4/5;
+}
+.hero-arch__media img {
+  object-position: 45% center;
+}
+.hero-page .scroll-cue {
+  min-height: 44px;
+}
+.chapter-art {
+  width: 100%;
+  aspect-ratio: 1.65;
+  object-fit: cover;
+  object-position: center 51%;
+}
+.nightfall {
+  aspect-ratio: 1.25;
+}
+.message-body p,
+.milestone__desc,
+.ticket__meta li,
+.postcard__message,
+.form-note,
+.field-error {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+.field-label {
+  font-size: 0.78rem;
+  letter-spacing: 0.15em;
+}
+.attendance-option {
+  font-size: 0.93rem;
+  line-height: 1.4;
+}
+.ticket__perf {
+  margin: 0 0 20px;
+}
+.ticket__meta strong {
+  font-size: 1.38rem;
+}
+.postcard__body {
+  min-height: 64px;
+}
+.postcard__message {
+  white-space: pre-line;
+}
+.postcard__meta {
+  color: #64533c;
+}
+.tube-progress {
+  box-shadow: none;
+}
+.tube-route {
+  position: relative;
+}
+.chapters .btn {
+  font-size: 0.79rem;
+  letter-spacing: 0.14em;
+}
+.chapters .btn-outline {
+  min-height: 48px;
+}
+.milestone__photo {
+  width: min(90%, 245px);
+}
+.lightbox {
+  max-width: 100%;
+  max-height: 100%;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+.lightbox:not([open]) {
+  display: none;
+}
+.lightbox__figure {
+  padding-top: calc(68px + env(safe-area-inset-top));
+}
+.lightbox__bar {
+  width: min(100%, 650px);
+  margin: auto;
+}
+.lightbox__img {
+  width: min(90vw, 65dvh, 690px);
+}
+.lightbox__icon-btn {
+  flex-shrink: 0;
+  color: var(--color-ivory);
+}
+.dismiss {
+  position: absolute;
+  right: 16px;
+  top: calc(14px + env(safe-area-inset-top));
+  z-index: 1;
+}
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 58%;
+  right: 0;
+  height: 3px;
+  transform-origin: 0 50%;
+  background: var(--color-gold);
+  z-index: 10;
+}
+.sound,
+.waypoints {
+  position: fixed;
+  z-index: 5;
+}
+.sound {
+  bottom: 28px;
+  left: 28px;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: var(--color-burgundy);
+  color: var(--color-ivory);
+  border: 1px solid var(--color-gold-soft);
+  outline-offset: 4px;
+  box-shadow:
+    0 4px 12px #27120042,
+    inset 0 0 0 3px var(--color-burgundy),
+    inset 0 0 0 4px #d9c08a7a;
+  transition: transform 0.4s;
+}
+.sound:hover {
+  transform: scale(1.055);
+}
+.waypoints {
+  bottom: 28px;
+  left: 29%;
+  transform: translateX(-50%);
+  display: flex;
+  color: var(--color-ivory);
+  background: #192c40eb;
+  border: 1px solid #d9c08ac7;
+  padding-inline: 8px;
+  box-shadow: 0 4px 18px #170f0044;
+  border-radius: 30px;
+}
+.waypoints a {
+  position: relative;
+  display: flex;
+  width: 44px;
+  height: 46px;
+  align-items: center;
+  justify-content: center;
+}
+.waypoints a[aria-current],
+.waypoints a:hover {
+  color: #ffda90;
+}
+.waypoints a[aria-current]::before {
+  content: '';
+  position: absolute;
+  bottom: 5px;
+  width: 4px;
+  height: 4px;
+  border-radius: 100%;
+  background: currentColor;
+}
+.waypoints a span {
+  position: absolute;
+  bottom: calc(100% + 7px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+  font-size: 14px;
+  padding: 3px 12px;
+  background: var(--color-navy);
+  border-radius: 2px;
+}
+.waypoints a:hover span,
+.waypoints a:focus-visible span {
+  opacity: 1;
+}
+@media (max-width: 63.999rem) {
+  .reading-progress {
+    left: 0;
+  }
+  .waypoints {
+    inset: auto 0 0;
+    transform: none;
+    flex-direction: row;
+    border-radius: 0;
+    border: 0;
+    border-top: 1px solid #b89b65;
+    padding: 6px 6px calc(7px + env(safe-area-inset-bottom));
+    background: var(--color-navy);
+    justify-content: space-evenly;
+  }
+  .waypoints a {
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+    height: 49px;
+  }
+  .waypoints a span {
+    position: static;
+    opacity: 1;
+    font-size: clamp(10px, 3vw, 13px);
+    padding: 0;
+    line-height: 1.25;
+  }
+  .waypoints a[aria-current]::before {
+    display: none;
+  }
+  .waypoints:has(+ .sound) {
+    padding-right: 56px;
+  }
+  .sound {
+    left: auto;
+    right: 8px;
+    bottom: calc(9px + env(safe-area-inset-bottom));
+    width: 44px;
+    height: 44px;
+  }
+  .chapters {
+    padding-bottom: calc(62px + env(safe-area-inset-bottom));
+    background: var(--color-navy-deep);
+  }
+  .chapters > div {
+    background-color: var(--color-ivory);
+    background-image: var(--texture-paper);
+  }
+  .hero-page,
+  .closing {
+    min-height: calc(100svh - 62px);
+  }
+  .closing {
+    min-height: 0;
+    padding-bottom: 90px;
+  }
+  .invite-section {
+    padding-inline: clamp(20px, 6vw, 46px);
+  }
+  html {
+    scroll-padding-bottom: calc(80px + env(safe-area-inset-bottom));
+  }
+  .chapters .btn {
+    letter-spacing: 0.1em;
+    padding-inline: 1rem;
+  }
+  .eyebrow {
+    letter-spacing: 0.2em;
+    gap: 0.5rem;
+  }
+  .eyebrow::before,
+  .eyebrow::after {
+    width: 1.1rem;
+  }
+}
+@media (max-width: 360px) {
+  .attendance-options {
+    grid-template-columns: 1fr;
+  }
+  .attendance-option {
+    min-height: 46px;
+    flex-direction: row;
+    gap: 10px;
+  }
+  .ticket__head-label {
+    letter-spacing: 0.15em;
+  }
+  .tube-route {
+    padding-left: 2.2rem;
+  }
+  .tube-stop {
+    left: -2.2rem;
+  }
+  .countdown__number {
+    font-size: 2.05rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sound:hover,
+  .gallery-card:hover .gallery-card__img {
+    transform: none;
+  }
+}

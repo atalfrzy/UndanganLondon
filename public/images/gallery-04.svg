@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" role="img" aria-label="Ilustrasi pasangan berjalan di jembatan dengan Big Ben di kejauhan">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a3f6c"/>
+      <stop offset="28%" stop-color="#76557f"/>
+      <stop offset="55%" stop-color="#c07975"/>
+      <stop offset="78%" stop-color="#eda16c"/>
+      <stop offset="100%" stop-color="#f9d391"/>
+    </linearGradient>
+    <radialGradient id="sunGlow">
+      <stop offset="0%" stop-color="#fff0c5" stop-opacity="0.95"/>
+      <stop offset="34%" stop-color="#ffd18a" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ffd18a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2ae6c"/>
+      <stop offset="26%" stop-color="#c67870"/>
+      <stop offset="60%" stop-color="#6f4666"/>
+      <stop offset="100%" stop-color="#2a2142"/>
+    </linearGradient>
+    <linearGradient id="path" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#241a3d"/>
+      <stop offset="100%" stop-color="#0f0a1e"/>
+    </linearGradient>
+    <radialGradient id="lampGlow">
+      <stop offset="0%" stop-color="#ffe3ab" stop-opacity="0.95"/>
+      <stop offset="38%" stop-color="#ffd087" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#ffd087" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffce8a" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffce8a" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="sunCore">
+      <stop offset="0%" stop-color="#fff7de"/>
+      <stop offset="70%" stop-color="#ffe3a8"/>
+      <stop offset="100%" stop-color="#ffd28c"/>
+    </radialGradient>
+    <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1.4" cy="1.4" r="0.8" fill="#1a1028" opacity="0.08"/>
+    </pattern>
+    <radialGradient id="vig" cx="50%" cy="45%" r="76%">
+      <stop offset="55%" stop-color="#140d22" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#140d22" stop-opacity="0.38"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="700" height="700" fill="url(#sky)"/>
+  <circle cx="470" cy="404" r="250" fill="url(#sunGlow)"/>
+  <circle cx="470" cy="404" r="46" fill="url(#sunCore)"/>
+
+  <!-- awan -->
+  <g fill="#9a688b" opacity="0.55">
+    <path d="M -20 110 C 50 94 120 100 176 114 C 120 128 50 126 -20 120 Z"/>
+    <path d="M 380 74 C 440 62 510 66 560 78 C 506 90 440 88 380 82 Z"/>
+  </g>
+  <g fill="#f6b87f" opacity="0.6">
+    <path d="M 20 268 C 84 254 160 258 216 270 C 158 284 84 282 20 276 Z"/>
+    <path d="M 484 216 C 544 204 610 208 660 218 C 608 230 544 228 484 222 Z"/>
+    <path d="M 250 160 C 290 152 336 156 372 164 C 336 174 290 172 250 166 Z" opacity="0.8"/>
+  </g>
+
+  <!-- burung -->
+  <g fill="none" stroke="#3a2a4a" stroke-width="2.4" stroke-linecap="round" opacity="0.75">
+    <path d="M 286 218 q 8 -8 16 0 q 8 -8 16 0"/>
+    <path d="M 326 194 q 6 -6 12 0 q 6 -6 12 0"/>
+    <path d="M 110 250 q 6 -6 12 0 q 6 -6 12 0"/>
+  </g>
+
+  <!-- London Eye kiri -->
+  <g opacity="0.8">
+    <g fill="none" stroke="#4b3563" stroke-width="3">
+      <circle cx="120" cy="316" r="80"/>
+      <circle cx="120" cy="316" r="72" stroke-width="1" opacity="0.65"/>
+      <path d="M 120 316 V 396 M 120 316 L 63 375 M 120 316 L 177 375 M 120 316 L 63 259 M 120 316 L 177 259" stroke-width="1.1"/>
+      <path d="M 108 316 L 78 474 M 132 316 L 162 474" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g fill="#4b3563">
+      <circle cx="120" cy="236" r="5"/><circle cx="177" cy="259" r="5"/><circle cx="200" cy="316" r="5"/>
+      <circle cx="177" cy="373" r="5"/><circle cx="120" cy="396" r="5"/><circle cx="63" cy="373" r="5"/>
+      <circle cx="40" cy="316" r="5"/><circle cx="63" cy="259" r="5"/><circle cx="120" cy="316" r="7"/>
+    </g>
+  </g>
+
+  <!-- Parliament + Big Ben -->
+  <g fill="#2e2147">
+    <rect x="196" y="404" width="196" height="70"/>
+    <path d="M 200 404 l 5 -9 l 5 9 l 5 -9 l 5 9 l 5 -9 l 5 9 l 5 -9 l 5 9 l 5 -9 l 5 9 l 5 -9 l 5 9 l 5 -9 l 5 9 l 5 -9 l 5 9 l 5 -9 l 5 9 l 5 -9 l 5 9 l 5 -9 l 5 9 l 5 -9 l 5 9 l 5 -9 l 5 9 l 5 -9 l 5 9 l 5 -9 l 5 9 l 5 -9 l 5 9 l 5 -9 l 5 9 l 5 -9 l 5 9 l 5 -9 l 5 9 l 5 -9 l 5 9 l 5 -9 l 5 9 Z"/>
+    <rect x="400" y="280" width="42" height="194"/>
+    <rect x="395" y="278" width="52" height="5"/>
+    <rect x="392" y="240" width="58" height="40"/>
+    <rect x="396" y="228" width="50" height="5"/>
+    <rect x="399" y="206" width="44" height="23"/>
+    <path d="M 421 162 C 425 180 434 196 448 208 L 394 208 C 408 196 417 180 421 162 Z"/>
+    <rect x="419.5" y="152" width="3" height="12"/>
+    <rect x="389" y="216" width="6" height="20"/>
+    <path d="M 387 216 l 5 -10 l 5 10 Z"/>
+    <rect x="447" y="216" width="6" height="20"/>
+    <path d="M 445 216 l 5 -10 l 5 10 Z"/>
+    <!-- jam -->
+    <circle cx="421" cy="260" r="16" fill="#f9e4b4"/>
+    <circle cx="421" cy="260" r="16" fill="none" stroke="#d9a55f" stroke-width="2.2"/>
+    <path d="M 421 260 V 250 M 421 260 L 428 264" stroke="#2e2147" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <circle cx="421" cy="260" r="2" fill="#2e2147"/>
+    <g fill="#ffd48c" opacity="0.8">
+      <rect x="407" y="300" width="3.6" height="15" rx="1.8"/>
+      <rect x="431" y="300" width="3.6" height="15" rx="1.8"/>
+      <rect x="407" y="336" width="3.6" height="15" rx="1.8"/>
+      <rect x="431" y="336" width="3.6" height="15" rx="1.8"/>
+      <rect x="407" y="372" width="3.6" height="15" rx="1.8"/>
+      <rect x="431" y="372" width="3.6" height="15" rx="1.8"/>
+      <rect x="212" y="424" width="5" height="14" rx="2.5"/>
+      <rect x="236" y="424" width="5" height="14" rx="2.5"/>
+      <rect x="260" y="424" width="5" height="14" rx="2.5"/>
+      <rect x="284" y="424" width="5" height="14" rx="2.5"/>
+      <rect x="308" y="424" width="5" height="14" rx="2.5"/>
+      <rect x="332" y="424" width="5" height="14" rx="2.5"/>
+      <rect x="356" y="424" width="5" height="14" rx="2.5"/>
+    </g>
+  </g>
+  <path d="M 442 280 H 444 V 474" stroke="#ffcf8a" stroke-width="2.2" opacity="0.5" fill="none"/>
+
+  <!-- skyline kanan jauh -->
+  <g fill="#4d3765" opacity="0.65">
+    <path d="M 560 474 L 568 356 L 576 474 Z"/>
+    <path d="M 590 474 L 588 400 Q 598 392 608 400 L 606 474 Z"/>
+    <rect x="620" y="410" width="22" height="64"/>
+    <rect x="650" y="428" width="26" height="46"/>
+  </g>
+
+  <!-- jembatan -->
+  <g>
+    <rect x="0" y="470" width="700" height="16" fill="#2b2044"/>
+    <rect x="0" y="470" width="700" height="2.4" fill="#6b4a6b"/>
+    <path d="M 0 486 V 508 Q 56 470 112 508 V 486 Z" fill="#2b2044"/>
+    <path d="M 140 486 V 508 Q 210 464 280 508 V 486 Z" fill="#2b2044"/>
+    <path d="M 316 486 V 508 Q 386 464 456 508 V 486 Z" fill="#2b2044"/>
+    <path d="M 492 486 V 508 Q 562 464 632 508 V 486 Z" fill="#2b2044"/>
+    <path d="M 660 486 V 508 Q 684 476 700 500 V 486 Z" fill="#2b2044"/>
+    <g>
+      <circle cx="80" cy="452" r="20" fill="url(#lampGlow)"/>
+      <circle cx="80" cy="452" r="3.6" fill="#ffe3aa"/>
+      <rect x="78.6" y="454" width="2.8" height="18" fill="#2b2044"/>
+      <circle cx="252" cy="452" r="20" fill="url(#lampGlow)"/>
+      <circle cx="252" cy="452" r="3.6" fill="#ffe3aa"/>
+      <rect x="250.6" y="454" width="2.8" height="18" fill="#2b2044"/>
+      <circle cx="530" cy="452" r="20" fill="url(#lampGlow)"/>
+      <circle cx="530" cy="452" r="3.6" fill="#ffe3aa"/>
+      <rect x="528.6" y="454" width="2.8" height="18" fill="#2b2044"/>
+      <circle cx="666" cy="452" r="20" fill="url(#lampGlow)"/>
+      <circle cx="666" cy="452" r="3.6" fill="#ffe3aa"/>
+      <rect x="664.6" y="454" width="2.8" height="18" fill="#2b2044"/>
+    </g>
+  </g>
+
+  <!-- sungai -->
+  <rect x="0" y="506" width="700" height="92" fill="url(#water)"/>
+  <rect x="0" y="505" width="700" height="2.6" fill="#ffe2a8" opacity="0.72"/>
+  <g fill="#ffe3a8">
+    <rect x="438" y="518" width="64" height="4.4" rx="2.2" opacity="0.85"/>
+    <rect x="446" y="532" width="48" height="3.6" rx="1.8" opacity="0.72"/>
+    <rect x="428" y="546" width="84" height="4.4" rx="2.2" opacity="0.62"/>
+    <rect x="450" y="560" width="40" height="3.4" rx="1.7" opacity="0.5"/>
+    <rect x="432" y="574" width="76" height="4" rx="2" opacity="0.4"/>
+  </g>
+  <g fill="none" stroke="#ffd9a3" stroke-width="1.6" stroke-linecap="round" opacity="0.4">
+    <path d="M 40 532 h 80"/><path d="M 200 556 h 70"/><path d="M 610 540 h 70"/><path d="M 120 574 h 60"/>
+  </g>
+  <rect x="398" y="506" width="46" height="90" fill="#1b1330" opacity="0.26"/>
+
+  <!-- dermaga / tanggul -->
+  <rect x="0" y="592" width="700" height="6" fill="#5a426a"/>
+  <rect x="0" y="598" width="700" height="102" fill="url(#path)"/>
+  <g stroke="#3a2c54" stroke-width="2" opacity="0.8">
+    <line x1="60" y1="546" x2="60" y2="592"/>
+    <line x1="140" y1="546" x2="140" y2="592"/>
+    <line x1="220" y1="546" x2="220" y2="592"/>
+    <line x1="600" y1="546" x2="600" y2="592"/>
+    <line x1="660" y1="546" x2="660" y2="592"/>
+    <line x1="0" y1="546" x2="700" y2="546" stroke-width="3"/>
+  </g>
+
+  <!-- lampu jalan kanan -->
+  <g>
+    <circle cx="598" cy="252" r="106" fill="url(#lampGlow)" opacity="0.9"/>
+    <rect x="593" y="252" width="7" height="348" fill="#170f29"/>
+    <rect x="584" y="590" width="24" height="24" fill="#170f29"/>
+    <rect x="584" y="430" width="24" height="5" fill="#170f29"/>
+    <path d="M 578 252 L 598 210 L 618 252 Z" fill="#ffe1a4"/>
+    <path d="M 574 252 h 48 l -8 -40 h -32 Z" fill="#ffe1a4"/>
+    <path d="M 574 252 h 48 l -8 -40 h -32 Z" fill="none" stroke="#170f29" stroke-width="4.5"/>
+    <path d="M 598 208 v -18" stroke="#170f29" stroke-width="5"/>
+    <circle cx="598" cy="188" r="4.6" fill="#170f29"/>
+  </g>
+
+  <!-- PASANGAN BERJALAN -->
+  <g>
+    <ellipse cx="356" cy="642" rx="92" ry="10" fill="#07040f" opacity="0.55"/>
+
+    <!-- pria -->
+    <g fill="#150f29">
+      <!-- kaki melangkah -->
+      <path d="M 296 562 L 314 562 L 306 632 L 290 632 Z"/>
+      <path d="M 314 562 L 334 562 L 342 630 L 326 634 Z"/>
+      <path d="M 286 632 h 22 l 6 8 h -30 z"/>
+      <path d="M 322 630 l 22 2 l 4 8 l -28 -1 z"/>
+      <!-- jas panjang -->
+      <path d="M 282 512 C 286 494 300 486 314 484 L 334 484 C 350 488 360 500 362 516 L 368 574 C 350 584 320 586 292 578 L 284 560 Z"/>
+      <!-- kepala -->
+      <ellipse cx="322" cy="458" rx="21" ry="24"/>
+      <path d="M 301 454 C 301 436 312 428 324 428 C 338 428 346 438 343 454 C 339 444 332 440 323 441 C 314 440 306 445 301 454 Z"/>
+      <rect x="315" y="476" width="14" height="14"/>
+    </g>
+    <!-- tangan pria merangkul wanita -->
+    <path d="M 350 498 C 366 498 380 502 388 514 L 384 524 C 374 514 362 510 348 510 Z" fill="#150f29"/>
+    <!-- rim pria -->
+    <path d="M 341 438 C 349 446 350 458 344 472 M 362 516 C 362 500 354 488 340 482" fill="none" stroke="url(#rim)" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- kemeja pria -->
+    <path d="M 314 484 L 322 500 L 330 484" fill="none" stroke="#ead9bc" stroke-width="2" opacity="0.55"/>
+
+    <!-- wanita -->
+    <g fill="#150f29">
+      <!-- kaki -->
+      <path d="M 372 574 L 388 574 L 384 634 L 370 634 Z"/>
+      <path d="M 390 574 L 406 574 L 410 632 L 396 634 Z"/>
+      <path d="M 366 634 h 20 l 3 8 h -25 z"/>
+      <path d="M 394 634 h 18 l 4 8 h -24 z"/>
+      <!-- mantel / gaun A-line -->
+      <path d="M 366 506 C 370 490 380 482 392 482 C 406 482 416 490 418 506 L 426 584 C 408 592 382 592 362 584 Z"/>
+      <!-- kepala -->
+      <ellipse cx="392" cy="462" rx="18.5" ry="21.5"/>
+      <path d="M 374 458 C 374 440 384 432 394 432 C 408 432 414 444 410 460 C 406 450 400 446 392 446 C 384 446 378 450 374 458 Z"/>
+      <circle cx="410" cy="444" r="9"/>
+      <rect x="385" y="478" width="13" height="12"/>
+    </g>
+    <!-- rim wanita -->
+    <path d="M 409 440 C 416 450 414 464 406 474 M 418 506 C 416 492 410 484 402 480" fill="none" stroke="url(#rim)" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- tas kecil -->
+    <g>
+      <path d="M 414 532 C 424 530 430 536 430 546" fill="none" stroke="#150f29" stroke-width="3"/>
+      <rect x="412" y="548" width="22" height="18" rx="4" fill="#722f37"/>
+      <rect x="416" y="552" width="14" height="10" rx="2" fill="none" stroke="#d9c08a" stroke-width="1.2" opacity="0.7"/>
+    </g>
+  </g>
+
+  <!-- vignette -->
+  <rect width="700" height="700" fill="url(#dots)"/>
+  <rect width="700" height="700" fill="url(#vig)"/>
+</svg>

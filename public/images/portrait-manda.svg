@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Potret cameo Manda">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="36%" r="78%">
+      <stop offset="0%" stop-color="#f9f2e6"/>
+      <stop offset="60%" stop-color="#eee2cc"/>
+      <stop offset="100%" stop-color="#d9c8aa"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0c893"/>
+      <stop offset="45%" stop-color="#b89b65"/>
+      <stop offset="100%" stop-color="#8a7042"/>
+    </linearGradient>
+    <radialGradient id="inside" cx="54%" cy="34%" r="72%">
+      <stop offset="0%" stop-color="#fcf7ec"/>
+      <stop offset="68%" stop-color="#f1e5cf"/>
+      <stop offset="100%" stop-color="#e3d3b7"/>
+    </radialGradient>
+    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1.7" cy="1.7" r="0.9" fill="#7a5e30" opacity="0.09"/>
+    </pattern>
+    <clipPath id="oval">
+      <ellipse cx="300" cy="354" rx="194" ry="250"/>
+    </clipPath>
+    <linearGradient id="sil" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8a3b44"/>
+      <stop offset="100%" stop-color="#63252d"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <rect width="600" height="800" fill="url(#dots)"/>
+
+  <!-- corner flourishes -->
+  <g fill="none" stroke="#b89b65" stroke-width="1.4" opacity="0.7">
+    <path d="M40 92 V58 Q40 40 58 40 H92"/>
+    <path d="M560 92 V58 Q560 40 542 40 H508"/>
+    <path d="M40 708 V742 Q40 760 58 760 H92"/>
+    <path d="M560 708 V742 Q560 760 542 760 H508"/>
+  </g>
+  <g fill="#b89b65" opacity="0.75">
+    <path d="M56 56 l5 5 -5 5 -5 -5z"/>
+    <path d="M544 56 l5 5 -5 5 -5 -5z"/>
+    <path d="M56 744 l5 5 -5 5 -5 -5z"/>
+    <path d="M544 744 l5 5 -5 5 -5 -5z"/>
+  </g>
+
+  <!-- oval frame -->
+  <ellipse cx="300" cy="354" rx="215" ry="271" fill="none" stroke="url(#ring)" stroke-width="2.4"/>
+  <ellipse cx="300" cy="354" rx="205" ry="261" fill="none" stroke="#b89b65" stroke-width="5.5"/>
+  <ellipse cx="300" cy="354" rx="197" ry="253" fill="url(#inside)"/>
+  <ellipse cx="300" cy="354" rx="197" ry="253" fill="none" stroke="#8a7042" stroke-width="1.4" opacity="0.55"/>
+
+  <g clip-path="url(#oval)">
+    <ellipse cx="300" cy="250" rx="150" ry="140" fill="#ffffff" opacity="0.32"/>
+
+    <!-- veil di belakang -->
+    <path
+      d="M 352 292 C 426 300 470 380 466 500 C 464 560 448 606 426 636 L 176 636 C 186 590 204 552 232 530 Z"
+      fill="#8a3b44"
+      opacity="0.2"
+    />
+
+    <!-- sanggul -->
+    <ellipse cx="368" cy="310" rx="54" ry="58" fill="url(#sil)"/>
+    <path d="M 330 274 C 354 254 394 256 414 278 C 394 274 360 280 340 300 Z" fill="#a44d56" opacity="0.55"/>
+
+    <!-- siluet wajah menghadap kiri -->
+    <path
+      d="M 432 630
+         C 426 566 396 524 344 500
+         C 352 478 354 456 350 432
+         C 374 404 380 358 364 322
+         C 346 268 288 232 236 244
+         C 202 252 180 282 177 312
+         C 175 330 177 342 180 351
+         C 173 358 164 370 160 383
+         C 158 392 165 398 177 399
+         C 182 401 184 405 182 409
+         C 178 414 174 419 178 426
+         C 181 431 185 434 183 440
+         C 186 451 196 461 212 465
+         C 228 471 240 482 244 498
+         C 246 512 244 526 238 540
+         C 206 552 182 580 172 630
+         Z"
+      fill="url(#sil)"
+    />
+
+    <!-- rambut depan bergelombang -->
+    <path
+      d="M 366 324 C 350 274 300 242 250 250 C 282 258 312 286 322 320 C 326 336 326 352 320 368 C 340 360 358 344 366 324 Z"
+      fill="#5a2027"
+      opacity="0.65"
+    />
+
+    <!-- rim light -->
+    <path
+      d="M 236 244 C 202 252 180 282 177 312 C 175 330 177 342 180 351 C 173 358 164 370 160 383 C 158 392 165 398 177 399"
+      fill="none"
+      stroke="#e0c893"
+      stroke-width="2.2"
+      opacity="0.55"
+      stroke-linecap="round"
+    />
+
+    <!-- anting & kalung -->
+    <circle cx="348" cy="386" r="4.2" fill="#d9c08a"/>
+    <circle cx="348" cy="397" r="2.4" fill="#d9c08a" opacity="0.85"/>
+    <path d="M 266 502 C 292 534 328 540 356 512" fill="none" stroke="#d9c08a" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="271" cy="508" r="2.3" fill="#f5ead2"/>
+    <circle cx="281" cy="516" r="2.4" fill="#f5ead2"/>
+    <circle cx="291" cy="523" r="2.5" fill="#f5ead2"/>
+    <circle cx="301" cy="527.5" r="2.6" fill="#f5ead2"/>
+    <circle cx="311" cy="530" r="2.6" fill="#f5ead2"/>
+    <circle cx="321" cy="527.5" r="2.6" fill="#f5ead2"/>
+    <circle cx="331" cy="523" r="2.5" fill="#f5ead2"/>
+    <circle cx="341" cy="517" r="2.4" fill="#f5ead2"/>
+    <circle cx="351" cy="510" r="2.3" fill="#f5ead2"/>
+
+    <!-- gaun -->
+    <path
+      d="M 244 540 C 286 524 326 524 350 540 C 356 562 352 586 340 606 C 320 588 282 588 262 606 C 248 588 242 562 244 540 Z"
+      fill="url(#sil)"
+    />
+    <path
+      d="M 244 540 C 268 552 300 556 334 552 C 344 562 348 572 350 584"
+      fill="none"
+      stroke="#e0c893"
+      stroke-width="1.4"
+      opacity="0.45"
+    />
+    <!-- kain gaun -->
+    <path d="M 216 636 C 232 580 282 546 300 546 C 318 546 368 580 384 636 Z" fill="url(#sil)"/>
+    <path d="M 262 590 C 258 606 256 620 256 634 M 300 570 C 300 594 300 614 302 634 M 338 590 C 342 606 344 620 346 634" stroke="#5a2027" stroke-width="2" opacity="0.55" fill="none"/>
+  </g>
+
+  <g transform="translate(300 688)">
+    <path d="M -78 0 C -46 -12 -22 -10 0 0 C 22 -10 46 -12 78 0" fill="none" stroke="#b89b65" stroke-width="1.6" opacity="0.8"/>
+    <path d="M 0 0 l 7 7 -7 7 -7 -7z" fill="#722f37"/>
+    <circle cx="-92" cy="1" r="2.4" fill="#b89b65"/>
+    <circle cx="92" cy="1" r="2.4" fill="#b89b65"/>
+  </g>
+  <text x="300" y="738" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="7" fill="#7a5e30">THE BRIDE</text>
+</svg>
